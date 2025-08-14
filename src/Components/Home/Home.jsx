@@ -1,5 +1,8 @@
 import React from 'react'
 import { Link } from 'react-router-dom';
+import '../../App.css';
+
+import chatgptImage from '../../assets/Chatgpt.png';
 
 export default function Home() {
     return (
@@ -11,14 +14,19 @@ export default function Home() {
 
                      <h1 className='text-2xl'>Hi Everyone I am a frontend developer with a strong eye for design and detail, I specialize in building responsive, user-friendly web interfaces using modern technologies like HTML5, CSS3, JavaScript (ES6+), React.js, and TailwindCSS. My focus has always been on delivering clean, maintainable code and intuitive UI/UX that drive real user engagement.
 </h1>
-<button style={{height:"50px" ,width:"100px", backgroundColor:'yellow', borderRadius:"12px" }}><a href="https://www.linkedin.com/in/anuragpandey26/">Linkedin</a></button>
+   <a href="https://www.linkedin.com/in/anuragpandey26/" target="_blank" rel="noopener noreferrer">
+      <button className="glow-btn">
+       
+        Linkedin
+      </button>
+    </a>
                             
                         
                     </div>
                 </div>
 
                 <div className="absolute inset-0 w-full sm:my-20 sm:pt-1 pt-12 h-full ">
-                    <img className="w-[500px] h-[400px] object-cover rounded-2xl" src="https://images.pexels.com/photos/5926382/pexels-photo-5926382.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="image1" />
+                    <img className="w-[500px] h-[400px] object-cover rounded-2xl" src={chatgptImage} alt="image1" />
                 </div>
             </aside>
 
